@@ -1,0 +1,9 @@
+Definition:
+
+Value refers to the useful insights and benefits that organizations can obtain from Big Data.
+
+Collecting a huge amount of data is not useful unless it helps an organization make better decisions, 
+solve problems, or improve performance.
+
+Example:
+Netflix analyzes users' watching behavior to recommend movies and shows they may like.

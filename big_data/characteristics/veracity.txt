@@ -1,0 +1,9 @@
+Definition:
+
+Veracity refers to the accuracy, quality, reliability, and trustworthiness of data.
+
+Big Data may contain incorrect, incomplete, duplicate, or misleading information. 
+Therefore, data must be cleaned and verified before making decisions.
+
+Example:
+A customer database may contain duplicate names, incorrect phone numbers, or missing information.

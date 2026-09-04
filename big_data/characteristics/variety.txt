@@ -1,0 +1,12 @@
+Definition:
+
+Variety refers to the different types and formats of data available.
+
+Big Data is not limited to numbers and tables. It can include:
+
+Structured data → Tables and databases
+Semi-structured data → JSON, XML
+Unstructured data → Images, videos, emails, social media posts, and audio
+
+Example:
+A company may analyze customer names and purchase records along with customer reviews, photos, and social media comments.

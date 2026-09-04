@@ -1,0 +1,8 @@
+Definition:
+
+Velocity refers to the speed at which data is generated, collected, and processed.
+
+In Big Data, information is often produced continuously and needs to be processed quickly, sometimes in real time.
+
+Example:
+Online payment systems process thousands of transactions every second and must quickly detect fraudulent transactions.

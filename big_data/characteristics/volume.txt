@@ -1,0 +1,9 @@
+Definition:
+
+Volume refers to the huge amount or quantity of data generated and collected from different sources.
+
+Traditional tools like Excel may struggle to handle extremely large datasets efficiently. 
+Big Data can involve terabytes, petabytes, or even exabytes of data.
+
+Example:
+Social media platforms generate millions of posts, photos, videos, comments, and messages every day.
