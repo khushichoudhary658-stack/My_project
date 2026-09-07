@@ -1,0 +1,5 @@
+Data Collection, Cleaning, and Transformation:
+
+Data Collection: The process of gathering data from different sources such as databases, websites, surveys, APIs, and files.
+Data Cleaning: The process of identifying and correcting errors, duplicates, missing values, and inconsistent data.
+Data Transformation: The process of converting data into a suitable format or structure for analysis.

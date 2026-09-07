@@ -1,0 +1,11 @@
+Exploratory Data Analysis (EDA) is the process of examining and understanding a dataset 
+to discover patterns, trends, relationships, and possible errors before performing detailed analysis or building models.
+
+Common activities in EDA:
+Understanding the dataset structure
+Checking missing values
+Finding duplicates and errors
+Identifying patterns and trends
+Detecting outliers
+Analyzing relationships between variables
+Creating charts and graphs

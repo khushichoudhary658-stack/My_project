@@ -1,0 +1,6 @@
+Requirement Gathering:
+
+Requirement gathering is the process of collecting, understanding, and documenting the needs, goals, and expectations 
+of stakeholders before starting a project or data analysis.
+
+It helps ensure that the final solution addresses the correct problem and business objectives.
