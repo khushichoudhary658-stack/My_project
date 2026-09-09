@@ -1,0 +1,5 @@
+Definition:
+
+Structured data is data organized in a fixed format, usually in rows and columns, making it easy to store and analyze.
+
+Example: Excel sheets and SQL databases.

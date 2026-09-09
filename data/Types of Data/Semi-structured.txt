@@ -1,0 +1,5 @@
+Definition:
+
+Semi-structured data does not follow a strict tabular format but contains tags, labels, or other organizational elements.
+
+Example: JSON and XML files.

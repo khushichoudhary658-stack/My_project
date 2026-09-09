@@ -1,0 +1,5 @@
+Definition:
+
+Unstructured data has no predefined format or structure, making it more difficult to organize and analyze.
+
+Example: Images, videos, audio files, emails, and social media posts.
